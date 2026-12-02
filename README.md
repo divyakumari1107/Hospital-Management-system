@@ -1,2 +1,3 @@
+ceatures list: Appointment Booking, Doctor Availability, Medical Records
 # Hospital-Management-system
-eatures list: Appointment Booking, Doctor Availability, Medical Records
+ceatures list: Appointment Booking, Doctor Availability, Medical Records
